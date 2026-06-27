@@ -282,6 +282,39 @@
         margin-top: 8px;
       }
 
+      .quote-accordion summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      .quote-accordion summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .quote-accordion summary::after {
+        content: "＋";
+        color: var(--muted);
+        font-size: 1.1rem;
+        line-height: 1;
+        transition: transform 180ms ease;
+        flex: 0 0 auto;
+      }
+
+      .quote-accordion[open] summary::after {
+        content: "−";
+      }
+
+      .quote-accordion span {
+        margin-top: 14px;
+        line-height: 1.95;
+      }
+
       .fresh {
         color: var(--fresh);
       }
@@ -428,11 +461,10 @@
                   <div class="status">ぎりぎりフレッシュ</div>
                 </div>
               </div>
-              <div class="quote">
-                「キャビアで味噌汁作った」<span
-                  >スーパーガールみたいないいキャラクターを持って味噌汁を作ってしまった。強調するはずだったアクションが足りなかった。ストーリーが弱くて何を言いたいのかよく分からない。映画に主題がない。また、俳優の使い方が悪い。ゼイスン・モモアが出演したのにこんな扱いするのかと思った。</span
-                >
-              </div>
+              <details class="quote quote-accordion">
+                <summary>「キャビアで味噌汁作った」</summary>
+                <span>スーパーガールみたいないいキャラクターを持って味噌汁を作ってしまった。強調するはずだったアクションが足りなかった。ストーリーが弱くて何を言いたいのかよく分からない。映画に主題がない。また、俳優の使い方が悪い。ゼイスン・モモアが出演したのにこんな扱いするのかと思った。</span>
+              </details>
             </article>
 
             <article class="card rotten">
@@ -468,11 +500,10 @@
                   <div class="status">Rotten</div>
                 </div>
               </div>
-              <div class="quote">
-                “辛口レビューでかなり低め。空気感としては容赦なし。”<span
-                  >eggの点数に合わせた短いコメント</span
-                >
-              </div>
+              <details class="quote quote-accordion">
+                <summary>“辛口レビューでかなり低め。空気感としては容赦なし。”</summary>
+                <span>eggの点数に合わせた短いコメント</span>
+              </details>
             </article>
           </div>
         </div>
